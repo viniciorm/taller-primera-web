@@ -5,11 +5,13 @@ Esta página es la guía y el ejemplo del taller. En 45–60 minutos puedes pasa
 ## Repite el ejercicio
 
 1. Abre `index.html` con doble clic. La guía funciona localmente sin instalar dependencias.
-2. Define cuatro datos: nombre, qué ofreces, para quién y qué quieres que haga la persona que visita.
-3. Copia el prompt de la guía en la IA que ya uses. Puedes probar primero con «Usar un ejemplo».
-4. Guarda el HTML que te entregue en un archivo llamado `index.html` dentro de una carpeta aparte. Usa texto plano y verifica que el nombre no termine en `.txt`.
-5. Abre tu archivo en el navegador y comprueba que el título, la descripción y el botón principal se entienden. Prueba el enlace antes de publicarlo.
-6. Pide a la IA un cambio a la vez. Guarda una copia del HTML anterior para poder volver a ella.
+2. Define tu idea en cuatro datos: nombre, qué ofreces, para quién y qué acción quieres que tome quien visite. Puedes cargar el ejemplo Taller Circular.
+3. Abre el mismo chat para los cuatro prompts. Elige una **identidad visual**, confirma la **estructura y el contenido**, genera el **HTML** y pide **una mejora** después de verlo. Entre pasos, responde a la IA con tus decisiones.
+4. Guarda el HTML en un archivo llamado `index.html` dentro de una carpeta aparte. Usa texto plano y verifica que el nombre no termine en `.txt`.
+5. Abre tu archivo en el navegador y comprueba que se entienda qué ofreces, para quién y cuál es la acción principal. Prueba el enlace antes de publicarlo.
+6. Guarda una copia del HTML anterior. Aplica una mejora, vuelve a guardar y recarga para ver qué cambió.
+
+El HTML ordena el contenido y el CSS le da estilo. Para el taller, los dos van en el mismo archivo.
 
 ## Publica tu propia página
 
@@ -33,7 +35,7 @@ Abre [Netlify Drop](https://app.netlify.com/drop) y arrastra la carpeta que cont
 
 ## Para facilitar el taller
 
-Dedica 5 min al ejemplo, 7 min a definir la idea, 18 min a crear y probar, 10 min a mostrar la publicación y 5 min al cierre. Con 60 minutos, agrega 15 min de acompañamiento. Comparte la URL de producción junto al QR para que también se pueda abrir en el notebook.
+Dedica 5 min al ejemplo, 7 min a explicar las partes de una web y definir la idea, 18 min a trabajar los cuatro prompts (4 + 4 + 6 + 4 min), 10 min a mostrar la publicación y 5 min al cierre. Con 60 minutos, agrega 15 min de acompañamiento. Comparte la URL de producción junto al QR para que también se pueda abrir en el notebook.
 
 ## Licencia
 
