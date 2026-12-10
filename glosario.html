@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Glosario y herramientas para crear y publicar tu primera página web con IA.">
+<title>Glosario y recursos | Taller web con IA</title>
+<style>
+:root{color-scheme:dark;--bg:#101218;--panel:#1b1e27;--ink:#f6f3ed;--muted:#c2c4cd;--accent:#d8fa80;--line:#373c48}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.65 system-ui,sans-serif}a{color:var(--accent)}:focus-visible{outline:3px solid var(--accent);outline-offset:4px}.wrap{width:min(100% - 2rem,68rem);margin:auto}header,footer{padding:1rem 0;border-bottom:1px solid var(--line)}header .wrap,nav,.actions{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}header .wrap{justify-content:space-between}header a{text-decoration:none}nav a{color:var(--muted)}.hero{padding:clamp(3rem,9vw,7rem) 0;display:grid;grid-template-columns:1.65fr 1fr;gap:2rem;align-items:center}h1,h2{line-height:1.06;letter-spacing:-.045em;margin:.2em 0 .45em}h1{font-size:clamp(2.8rem,8vw,6rem)}h2{font-size:clamp(1.8rem,5vw,2.8rem)}.tag{font:700 .85rem ui-monospace,monospace;color:var(--accent);letter-spacing:.08em}.lead{font-size:1.2rem;max-width:40rem;color:var(--muted)}.card,.step{border:1px solid var(--line);border-radius:1.25rem;background:var(--panel);padding:clamp(1rem,4vw,2rem)}.card p,.step p{margin:.5rem 0 1rem}.step{margin:0 0 1rem;scroll-margin-top:1rem}.timeline{padding-left:1.2rem}label{display:grid;gap:.3rem;font-weight:650}input,textarea{width:100%;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:.65rem;padding:.8rem;font:inherit}textarea{min-height:15rem;resize:vertical}.fields{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:1rem 0}button,.button{background:var(--accent);color:#141b0b;border:0;border-radius:.7rem;padding:.7rem 1rem;font:inherit;font-weight:750;text-decoration:none;cursor:pointer;display:inline-block}.secondary{background:#343a49;color:var(--ink)}code{overflow-wrap:anywhere}footer{margin-top:3rem;border-top:1px solid var(--line);color:var(--muted)}@media(max-width:650px){.hero,.fields{grid-template-columns:1fr}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.prompt-card{padding:1.2rem 0;border-top:1px solid var(--line)}.prompt-card h3{margin:.3rem 0;font-size:1.3rem}.prompt-card textarea{min-height:10rem;font-weight:400}.prompt-card .actions{margin-top:.7rem}.copy-status{color:var(--muted)}
+
+.intro{padding:clamp(2rem,7vw,5rem) 0 1.5rem}.intro h1{font-size:clamp(2.5rem,7vw,5rem)}.resource-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1rem}.resource-grid article{padding:1rem}.resource-grid h3{margin:.25rem 0}.term-list{margin:0}.term-list>div{padding:.8rem 0;border-top:1px solid var(--line)}.term-list dt{font-weight:750}.term-list dd{margin:.15rem 0;color:var(--muted)}.quicklinks{display:flex;flex-wrap:wrap;gap:.6rem 1rem;padding:0;list-style:none}.step[hidden],.term-list>div[hidden]{display:none}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a href="./"><strong>← Volver al taller</strong></a><nav aria-label="Navegación del glosario"><a href="#glosario">Glosario</a><a href="#recursos">Recursos</a></nav></div></header>
+<main class="wrap">
+<section class="intro" id="glosario">
+<h1>Glosario y recursos</h1>
+<p class="lead">Encuentra las palabras que usamos en el taller y herramientas para seguir construyendo tu página.</p>
+<ul class="quicklinks"><li><a href="#ia">Inteligencia artificial</a></li><li><a href="#web">Partes de una página</a></li><li><a href="#publicacion">Guardar y publicar</a></li><li><a href="#recursos">Herramientas para seguir</a></li></ul>
+<label for="buscar">Buscar en el glosario</label><input id="buscar" type="search" placeholder="Ej. deploy, prompt o GitHub" autocomplete="off">
+<p id="resultado" role="status"></p>
+</section>
+<section class="step glossary-group" id="ia"><h2>Inteligencia artificial</h2><dl class="term-list"><div><dt>Inteligencia artificial (IA)</dt><dd>Tecnología que puede ayudar a resolver tareas como clasificar información, responder preguntas o generar ideas.</dd></div>
+<div><dt>IA generativa</dt><dd>Tipo de IA que crea contenido, como texto, imágenes o código. En el taller la usamos para convertir una idea en una página web.</dd></div>
+<div><dt>ChatGPT</dt><dd>Asistente de IA de OpenAI. Puedes pegar los prompts del taller, pedirle el archivo HTML y luego solicitar cambios específicos. <a href="https://chatgpt.com/">Abrir ChatGPT</a>.</dd></div>
+<div><dt>Prompt</dt><dd>La instrucción que le das a la IA. Por ejemplo, «Crea una página para mi taller de reparación de ropa, con un botón para consultar fechas».</dd></div>
+<div><dt>Iterar</dt><dd>Probar una versión y mejorarla en pasos pequeños. En el taller, abre tu página y pide un cambio concreto antes de volver a probarla.</dd></div></dl></section>
+<section class="step glossary-group" id="web"><h2>Partes de una página</h2><dl class="term-list"><div><dt>Landing page</dt><dd>Página pensada para presentar una idea y guiar hacia una acción, como conocer un proyecto, inscribirse o escribirte.</dd></div>
+<div><dt>HTML</dt><dd>El formato con el que organizas el contenido de una página: títulos, párrafos, imágenes y enlaces.</dd></div>
+<div><dt>index.html</dt><dd>El nombre habitual del archivo que abre la portada de un sitio estático. En el taller lo guardas y lo abres en el navegador con doble clic.</dd></div>
+<div><dt>CSS</dt><dd>Las reglas que le dan estilo al HTML: colores, tipografías, espacios y distribución.</dd></div>
+<div><dt>JavaScript</dt><dd>Lenguaje que permite agregar interacciones. Por ejemplo, en la guía se usa para que los botones copien los prompts.</dd></div>
+<div><dt>Sitio estático</dt><dd>Sitio que entrega archivos listos para leer, como HTML, CSS e imágenes. Puede tener interacciones en el navegador y es suficiente para la primera página del taller.</dd></div>
+<div><dt>Diseño adaptable (responsive)</dt><dd>Diseño que reorganiza la página para que se vea y se pueda usar bien en celular, tablet y computador.</dd></div>
+<div><dt>Llamada a la acción (CTA)</dt><dd>Botón o enlace que indica el próximo paso. Por ejemplo, «Reserva tu cupo» o «Ver el proyecto».</dd></div>
+<div><dt>URL y dominio</dt><dd>La URL es la dirección completa de una página. El dominio es el nombre del sitio dentro de esa dirección, como taller-primera-web.vercel.app.</dd></div></dl></section>
+<section class="step glossary-group" id="publicacion"><h2>Guardar y publicar</h2><dl class="term-list"><div><dt>Git</dt><dd>Herramienta para llevar un historial de cambios en los archivos de un proyecto.</dd></div>
+<div><dt>GitHub</dt><dd>Plataforma donde puedes guardar y compartir proyectos que usan Git. En el taller subimos ahí el archivo index.html. <a href="https://github.com/">Abrir GitHub</a>.</dd></div>
+<div><dt>Repositorio (repo)</dt><dd>La carpeta del proyecto en GitHub, con sus archivos y su historial. Para el ejercicio, index.html debe quedar en la carpeta principal.</dd></div>
+<div><dt>Commit</dt><dd>Un cambio guardado en el historial del repositorio. Cuando confirmas la subida de index.html en GitHub, creas un commit.</dd></div>
+<div><dt>Rama main</dt><dd>La línea principal de trabajo del repositorio. En este taller la usamos como origen de la versión pública.</dd></div>
+<div><dt>Hosting o alojamiento web</dt><dd>Servicio que guarda los archivos de tu sitio y los pone a disposición de quienes abren su dirección en internet.</dd></div>
+<div><dt>Vercel</dt><dd>Plataforma de alojamiento. En el taller importamos el repositorio de GitHub a Vercel y desde ahí publicamos la página. <a href="https://vercel.com/docs/git#deploying-a-git-repository">Ver cómo publicar desde GitHub</a>.</dd></div>
+<div><dt>Deploy o despliegue</dt><dd>El paso de publicar una versión del sitio para abrirla en una URL. En Vercel, el botón Deploy inicia ese proceso.</dd></div>
+<div><dt>Build o compilación</dt><dd>Proceso que algunas herramientas usan para preparar los archivos antes de publicarlos. El HTML del taller ya está listo para abrirse, así que puedes dejar el comando de compilación sin configurar.</dd></div>
+<div><dt>Producción y vista previa</dt><dd>Producción es la versión que compartes con tu público. Una vista previa sirve para probar cambios antes de llevarlos a producción.</dd></div></dl></section>
+<section id="recursos"><h2>Herramientas para seguir construyendo</h2><p>Elige según lo que quieras hacer ahora. Para repetir el ejercicio completo, vuelve a la <a href="./#idea">guía del taller</a>.</p>
+<div class="resource-grid"><article class="card"><span class="tag">Preparar el contenido</span><h3>NotebookLM (Gemini Notebook)</h3><p>Úsalo para ordenar tus notas y fuentes y preparar el contenido de tu página. Por ejemplo, reúne la descripción de tu proyecto y pídele un esquema con preguntas frecuentes.</p><a href="https://notebook.google/">Conocer NotebookLM (Gemini Notebook)</a></article>
+<article class="card"><span class="tag">Explorar el diseño</span><h3>Google Stitch</h3><p>Describe la página que imaginas y explora propuestas visuales. Pruébalo para comparar una portada con imagen grande y otra centrada en el botón de contacto.</p><a href="https://stitch.google.com/">Conocer Google Stitch</a></article>
+<article class="card"><span class="tag">Construir con código</span><h3>Google Antigravity</h3><p>Entorno de desarrollo con IA. Sirve para trabajar con los archivos de un proyecto, pedir cambios y revisar cómo quedó el código. Puedes explorarlo después de completar tu primer index.html.</p><a href="https://antigravity.google/">Conocer Google Antigravity</a></article>
+<article class="card"><span class="tag">Publicar sin código</span><h3>Notion Sites</h3><p>Convierte una página de Notion en un sitio web. Es una opción para publicar un portafolio, una guía o una página de evento sencilla.</p><a href="https://www.notion.com/es/help/public-pages-and-web-publishing">Conocer Notion Sites</a></article>
+<article class="card"><span class="tag">Publicar un HTML sin GitHub</span><h3>Netlify Drop</h3><p>Arrastra la carpeta que contiene index.html para publicar tu página estática. Sigue las indicaciones de acceso que aparezcan.</p><a href="https://app.netlify.com/drop">Conocer Netlify Drop</a></article></div>
+</section>
+</main>
+<footer><div class="wrap"><a href="./">De tu idea a tu primera página web</a></div></footer>
+<script>
+const searchField = document.querySelector('#buscar');
+const groups = document.querySelectorAll('.glossary-group');
+const result = document.querySelector('#resultado');
+const normalize = (text) => text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+searchField.addEventListener('input', () => {
+  const query = normalize(searchField.value.trim());
+  let matches = 0;
+  groups.forEach((group) => {
+    let visible = 0;
+    group.querySelectorAll('dl > div').forEach((entry) => {
+      entry.hidden = !normalize(entry.textContent).includes(query);
+      if (!entry.hidden) visible += 1;
+    });
+    group.hidden = visible === 0;
+    matches += visible;
+  });
+  result.textContent = query ? (matches ? matches + (matches === 1 ? ' término encontrado.' : ' términos encontrados.') : 'No encontramos ese término. Prueba con otra palabra.') : '';
+});
+</script>
+</body>
+</html>
